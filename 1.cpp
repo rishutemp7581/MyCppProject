@@ -7,5 +7,6 @@ int main() {
   //i am now in master branch after merging 1stBranch in it 
      //i am from 2stBranch changing this 1st time in this branch in 1.cpp
      //i am from 2stBranch changing this 2nd time in 1.cpp
+    // i am from 3stBranch changing this 2nd time in 1.cpp
     return 0;
 }
